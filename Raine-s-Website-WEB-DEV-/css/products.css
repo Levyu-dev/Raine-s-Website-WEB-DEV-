@@ -377,19 +377,21 @@ body {
     font-weight: 800;
 }
 
-/* Like pill */
-.product-card::after {
+/* Favorite control */
+.product-card .product-favorite-toggle {
     display: inline-flex;
+    min-height: 34px;
     width: fit-content;
     flex-shrink: 0;
     align-items: center;
     justify-content: center;
-    margin: 0.2rem 1rem 0.8rem auto;
-    padding: 0.35rem 0.85rem;
+    margin: auto 1rem 0.8rem auto;
+    border: 0;
     border-radius: 999px;
     background: var(--blush);
     color: var(--strawberry);
-    content: "\2661  Like";
+    padding: 0.35rem 0.85rem;
+    cursor: pointer;
     font-family: Arial, sans-serif;
     font-size: 0.85rem;
     font-weight: 700;
@@ -397,10 +399,10 @@ body {
     transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
-.product-card:hover::after {
+.product-card .product-favorite-toggle:hover,
+.product-card .product-favorite-toggle[aria-pressed="true"] {
     background: var(--strawberry);
     color: var(--off-white);
-    content: "\2665  Like";
     transform: scale(1.04);
 }
 
