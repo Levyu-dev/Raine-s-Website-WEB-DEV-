@@ -5,15 +5,12 @@
     --rose: #E77B91;
     --pink: #F5B8CC;
     --blush: #FCE9EF;
-    --peach: #FFF0E9;
-    --butter: #F4D68A;
     --berry: #542A3A;
     --off-white: #FFF9F6;
     --muted: #806773;
 }
 
 body {
-    margin: 0;
     background-color: var(--off-white);
     color: var(--berry);
     font-family: Georgia, "Times New Roman", serif;
@@ -58,6 +55,7 @@ body {
 .gallery-header h2 {
     margin: 0;
     color: var(--berry);
+    font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(42px, 5vw, 64px);
     font-weight: 700;
     line-height: 1.08;
@@ -125,10 +123,6 @@ body {
     font-size: clamp(30px, 3vw, 40px);
     font-weight: 400;
     line-height: 1.2;
-}
-
-.featured-gallery > h2 {
-    color: #542A3A;
 }
 
 /* Featured image layout */

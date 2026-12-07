@@ -3,7 +3,6 @@
 
 :root {
     --home-strawberry: #B83250;
-    --home-rose: #E77B91;
     --home-pink: #F5B8CC;
     --home-blush: #FCE9EF;
     --home-peach: #FFF0E9;
@@ -14,13 +13,6 @@
 }
 
 /* General page setup */
-
-html,
-body {
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-}
 
 body {
     padding-top: var(--nav-height);
@@ -296,75 +288,6 @@ body {
     color: var(--home-berry);
 }
 
-/* Homepage footer */
-
-.home-footer {
-    width: calc(100% - var(--sidebar-width));
-    box-sizing: border-box;
-    margin-left: var(--sidebar-width);
-    padding: 45px 48px 20px;
-    background-color: var(--home-berry);
-    color: var(--home-white);
-}
-
-.footer-content {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 35px;
-    max-width: 1320px;
-    margin: 0 auto;
-}
-
-.footer-brand h2 {
-    margin: 0 0 10px;
-    color: var(--home-white);
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-}
-
-.footer-brand p {
-    margin: 0;
-    color: rgba(255, 249, 246, 0.75);
-    font-size: 13px;
-}
-
-.footer-details {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-
-.footer-details p {
-    margin: 0;
-    color: rgba(255, 249, 246, 0.85);
-    font-size: 12px;
-    line-height: 2;
-}
-
-.footer-details strong {
-    color: var(--home-white);
-    font-size: 13px;
-}
-
-.footer-details a {
-    color: var(--home-butter);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-
-.footer-bottom {
-    grid-column: 1 / -1;
-    margin-top: 25px;
-    padding-top: 18px;
-    border-top: 1px solid rgba(255, 249, 246, 0.2);
-}
-
-.footer-bottom p {
-    margin: 0;
-    color: rgba(255, 249, 246, 0.7);
-    font-size: 11px;
-}
-
 /* Tablet layout */
 
 @media (max-width: 1000px) {
@@ -386,10 +309,6 @@ body {
 
     .feature-block {
         padding: 25px 20px;
-    }
-
-    .home-footer {
-        padding: 40px 28px 20px;
     }
 }
 
@@ -428,10 +347,6 @@ body {
 
     .feature-block {
         padding: 28px;
-    }
-
-    .footer-content {
-        grid-template-columns: 1fr;
     }
 }
 
@@ -483,15 +398,6 @@ body {
 
     .feature-block {
         padding: 25px 22px;
-    }
-
-    .home-footer {
-        padding: 35px 20px 18px;
-    }
-
-    .footer-details {
-        grid-template-columns: 1fr;
-        gap: 20px;
     }
 }
 

@@ -1,0 +1,91 @@
+/* Shared footer used on the Home and About pages */
+.home-footer {
+    width: calc(100% - var(--sidebar-width));
+    box-sizing: border-box;
+    margin-left: var(--sidebar-width);
+    padding: 45px 48px 20px;
+    background-color: #542A3A;
+    color: #FFF9F6;
+    font-family: "Poppins", sans-serif;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 35px;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.footer-brand h2 {
+    margin: 0 0 10px;
+    color: #FFF9F6;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+}
+
+.footer-brand p {
+    margin: 0;
+    color: rgba(255, 249, 246, 0.75);
+    font-size: 13px;
+}
+
+.footer-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.footer-details p {
+    margin: 0;
+    color: rgba(255, 249, 246, 0.85);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-details strong {
+    color: #FFF9F6;
+    font-size: 13px;
+}
+
+.footer-details a {
+    color: #F4D68A;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-bottom {
+    grid-column: 1 / -1;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 249, 246, 0.2);
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: rgba(255, 249, 246, 0.7);
+    font-size: 11px;
+}
+
+@media (max-width: 1000px) {
+    .home-footer {
+        padding: 40px 28px 20px;
+    }
+}
+
+@media (max-width: 750px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .home-footer {
+        padding: 35px 20px 18px;
+    }
+
+    .footer-details {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}

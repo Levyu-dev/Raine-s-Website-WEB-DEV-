@@ -6,20 +6,12 @@
     --contact-pink: #F5B8CC;
     --contact-blush: #FCE9EF;
     --contact-peach: #FFF0E9;
-    --contact-butter: #F4D68A;
     --contact-berry: #542A3A;
     --contact-white: #FFF9F6;
     --contact-muted: #806773;
 }
 
 /* Base */
-html,
-body {
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-}
-
 body {
     background-color: var(--contact-white);
     color: var(--contact-berry);
@@ -65,6 +57,7 @@ body {
 .contact-intro h1 {
     margin: 0;
     color: var(--contact-berry);
+    font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(40px, 5vw, 65px);
     font-weight: 700;
     line-height: 1.08;
@@ -102,35 +95,15 @@ body {
 
 /* Contact information panel */
 .contact-details {
-    position: relative;
     display: flex;
     flex-direction: column;
     min-width: 0;
     padding: 35px 30px;
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 26px;
-    background:
-        radial-gradient(
-            circle at 100% 0%,
-            rgba(245, 184, 204, 0.32),
-            transparent 17rem
-        ),
-        linear-gradient(145deg, #B83250, #9E2948);
+    background: var(--contact-strawberry);
     color: var(--contact-white);
     box-shadow: 0 14px 32px rgba(184, 50, 80, 0.18);
-}
-
-.contact-details::after {
-    position: absolute;
-    right: -75px;
-    bottom: -85px;
-    width: 220px;
-    height: 220px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 50%;
-    content: "";
-    pointer-events: none;
 }
 
 .contact-details-heading {
@@ -152,13 +125,8 @@ body {
 
 /* Contact information boxes */
 .contact-info-box {
-    position: relative;
     margin-top: 16px;
     padding: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 17px;
-    background: rgba(255, 249, 246, 0.1);
-    backdrop-filter: blur(5px);
 }
 
 .contact-number {
@@ -284,7 +252,6 @@ body {
 .contact-form-card input[type="time"],
 .contact-form-card select,
 .contact-form-card textarea {
-    box-sizing: border-box;
     width: 100%;
     min-width: 0;
     padding: 13px 14px;

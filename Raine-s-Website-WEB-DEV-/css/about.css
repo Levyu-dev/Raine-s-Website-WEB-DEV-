@@ -13,13 +13,6 @@
     --about-muted: #806773;
 }
 
-html,
-body {
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-}
-
 body {
     position: relative;
     background-color: var(--about-peach);
@@ -251,7 +244,6 @@ body {
 /* Story Photo */
 
 .story-photo-card {
-    position: relative;
     padding: 10px;
 }
 
@@ -429,28 +421,6 @@ body {
 }
 
 
-/* Footer */
-
-footer {
-    box-sizing: border-box;
-    width: calc(100% - var(--sidebar-width));
-    margin-left: var(--sidebar-width);
-    padding: 26px 32px 30px;
-    border-top: 1px solid rgba(245, 184, 204, 0.2);
-    background: var(--about-berry);
-    color: var(--about-white);
-    font-family: "Poppins", Arial, sans-serif;
-    text-align: center;
-}
-
-footer p {
-    margin: 5px auto;
-    color: var(--about-white);
-    font-size: 11px;
-    line-height: 1.7;
-}
-
-
 /* Tablet */
 
 @media (max-width: 900px) {
@@ -490,8 +460,7 @@ footer p {
 
 @media (max-width: 650px) {
 
-    .main-container,
-    footer {
+    .main-container {
         width: 100%;
         margin-left: 0;
     }
@@ -615,14 +584,6 @@ footer p {
         margin-top: 18px;
         padding: 34px 18px;
         border-radius: 22px;
-    }
-
-    footer {
-        padding: 22px 18px 26px;
-    }
-
-    footer p {
-        font-size: 10px;
     }
 }
 

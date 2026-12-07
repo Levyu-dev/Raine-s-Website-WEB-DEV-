@@ -71,11 +71,6 @@ body {
     object-fit: cover;
 }
 
-.top-container > img#logo {
-    width: 56px;
-    height: 56px;
-}
-
 #nav-bar {
     display: flex;
     align-items: center;
@@ -527,8 +522,7 @@ footer {
         background: var(--nav-dark-gray);
     }
 
-    .top-container > img,
-    .top-container > img#logo {
+    .top-container > img {
         width: 44px;
         height: 44px;
         flex-basis: 44px;
@@ -725,10 +719,6 @@ footer {
 .account-button-primary {
     background: var(--nav-rose);
     color: var(--nav-white);
-}
-
-.account-button-primary:hover {
-    background: var(--nav-rose);
 }
 
 .account-button-secondary {
