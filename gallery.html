@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/gallery.css">
+    <link rel="stylesheet" href="gallery.css">
     <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="floating.css">
 </head>
 
 <body>
@@ -207,21 +208,7 @@
 </section>
 
 <script src="../js/nav.js" defer></script>
-<script>
-    const shareBtn = document.querySelector('share-moment-button');
-    const modalContainer = document.getElementById('upload-modal-container');
-
-    shareBtn.addEventListener('click', async () => {
-        if (!modalContainer.innerHTML.trim()) {
-            const response = await fetch('float-gallery.html');
-            modalContainer.innerHTML = await response.text();
-
-            document.getElementById('close-btn').addEventListener('click', () => {
-                modalContainer.innerHTML = '';
-            })
-        }
-    })
-</script>
+<script src="floating.js" defer></script>
 </body>
 </html>
 
