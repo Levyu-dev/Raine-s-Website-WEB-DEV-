@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raine's Cakes and Pastries | Products</title>
+
+    <link rel="stylesheet" href="../css/products.css">
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/products-cart.css">
+    <link rel="stylesheet" href="../css/js-features.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="top-container" id="logo">
+            <img src="../assets/logo.jpg" alt="Raine's Cakes and Pastries logo">
+
+            <button class="mobile-menu-toggle" type="button"
+                aria-controls="site-sidebar" aria-expanded="false" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="nav-bar" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="Products.html" aria-current="page">Products</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="Contact.html">Contact Us</a>
+            </nav>
+        </div>
+
+        <aside class="sidebar" id="site-sidebar" aria-label="User access panel" aria-hidden="false">
+            <button class="sidebar-collapse-toggle" type="button"
+                aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar">
+                <span aria-hidden="true">‹</span>
+            </button>
+
+            <nav class="sidebar-site-nav" aria-label="Site navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="Products.html" aria-current="page">Products</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="Contact.html">Contact Us</a>
+            </nav>
+
+            <div class="sidebar-brand">
+                <img src="../assets/logo.jpg" alt="Raine's Cakes and Pastries logo">
+                <div>
+                    <strong>Raine's</strong>
+                    <small>Welcome back!</small>
+                </div>
+            </div>
+
+            <section class="sidebar-section" aria-labelledby="profile-section">
+                <h2 class="sidebar-section-title" id="profile-section">PROFILE</h2>
+                <button type="button" data-tooltip="My Profile" aria-label="My Profile">
+                    <img class="sidebar-icon" src="../assets/sidebar/profile.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">My Profile</span>
+                </button>
+                <button type="button" data-tooltip="Favorites" aria-label="Favorites">
+                    <img class="sidebar-icon" src="../assets/sidebar/favorites.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">Favorites</span>
+                </button>
+            </section>
+
+            <section class="sidebar-section" aria-labelledby="raine-section">
+                <h2 class="sidebar-section-title" id="raine-section">RAINE'S</h2>
+                <button type="button" data-tooltip="My Orders" aria-label="My Orders">
+                    <img class="sidebar-icon" src="../assets/sidebar/orders.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">My Orders</span>
+                </button>
+                <button type="button" data-tooltip="Our Branches" aria-label="Our Branches">
+                    <img class="sidebar-icon" src="../assets/sidebar/location.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">Our Branches</span>
+                </button>
+            </section>
+
+            <section class="sidebar-section" aria-labelledby="support-section">
+                <h2 class="sidebar-section-title" id="support-section">SUPPORT</h2>
+                <button type="button" data-tooltip="Settings" aria-label="Settings">
+                    <img class="sidebar-icon" src="../assets/sidebar/settings.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">Settings</span>
+                </button>
+                <button type="button" data-tooltip="Help &amp; Support" aria-label="Help &amp; Support">
+                    <img class="sidebar-icon" src="../assets/sidebar/help.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">Help &amp; Support</span>
+                </button>
+            </section>
+
+            <section class="sidebar-section" aria-labelledby="account-section">
+                <h2 class="sidebar-section-title" id="account-section">ACCOUNT</h2>
+                <button type="button" data-tooltip="Log Out" aria-label="Log Out">
+                    <img class="sidebar-icon" src="../assets/sidebar/logout.svg" alt="" aria-hidden="true">
+                    <span class="sidebar-label">Log Out</span>
+                </button>
+            </section>
+
+            <div class="sidebar-editorial" aria-hidden="true">BAKED WITH LOVE</div>
+
+            <div class="sidebar-branding" aria-hidden="true">
+                <span></span>
+                <p>MADE FOR SWEET<br>MOMENTS.</p>
+            </div>
+        </aside>
+
+        <button class="sidebar-backdrop" type="button" aria-label="Close menu" hidden></button>
+    </header>
+
+    <main class="products-main">
+
+        <div class="menu-header" id="content">
+            <h1>Products</h1>
+            <p>Discover our wide range of delicious cakes, pastries, and many more. Crafted with love and care to satisfy your sweet cravings!</p>
+        </div>
+
+        <nav class="category-nav" aria-label="Product categories">
+            <a href="#coffee">Coffee</a>
+            <a href="#non-coffee">Non-Coffee</a>
+            <a href="#pasta">Pasta</a>
+            <a href="#sandwiches">Sandwiches</a>
+            <a href="#pastries">Pastries</a>
+            <a href="#cakes">Cakes</a>
+            <a href="#rice-meals">Rice Meals</a>
+        </nav>
+
+        <div class="menu-content">
+
+            <!-- COFFEE SECTION -->
+            <div class="product-category" id="coffee">
+                <div class="category-header">
+                    <div>
+                        <h3>COFFEE</h3>
+                        <p class="category-description">Handcrafted coffee favorites for every kind of craving.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/sea%20salt%20latte.jpg" alt="Sea Salt Latte">
+                        <h4>Sea Salt Latte</h4>
+                        <p>₱190</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/salted%20caramel.jpg" alt="Salted Caramel">
+                        <h4>Salted Caramel</h4>
+                        <p>₱170</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/biscoff%20latte.jpg" alt="Biscoff Latte">
+                        <h4>Biscoff Latte</h4>
+                        <p>₱190</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- NON-COFFEE SECTION -->
+            <div class="product-category" id="non-coffee">
+                <div class="category-header">
+                    <div>
+                        <h3>NON-COFFEE</h3>
+                        <p class="category-description">Sweet, creamy sips made for slow afternoons.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/pink%20drink.jpg" alt="Pink Drink">
+                        <h4>Pink Drink</h4>
+                        <p>₱130</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/biscoff%20milk.jpg" alt="Biscoff Milk">
+                        <h4>Biscoff Milk</h4>
+                        <p>₱170</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/strawberry%20milk.jpg" alt="Strawberry Milk">
+                        <h4>Strawberry Milk</h4>
+                        <p>₱140</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PASTA SECTION -->
+            <div class="product-category" id="pasta">
+                <div class="category-header">
+                    <div>
+                        <h3>PASTA</h3>
+                        <p class="category-description">Comforting plates prepared for a satisfying meal.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/creamy%20bacon%20carbonara.jpg" alt="Creamy Bacon Carbonara">
+                        <h4>Creamy Bacon Carbonara</h4>
+                        <p>₱200</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/chicken%20pesto.jpg" alt="Chicken Pesto">
+                        <h4>Chicken Pesto</h4>
+                        <p>₱200</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/bolognese.jpg" alt="Bolognese">
+                        <h4>Bolognese</h4>
+                        <p>₱200</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SANDWICHES AND BURGERS -->
+            <div class="product-category" id="sandwiches">
+                <div class="category-header">
+                    <div>
+                        <h3>SANDWICHES/BURGERS</h3>
+                        <p class="category-description">Hearty café classics made for an easy bite.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/caramelized%20onion%20burger.jpg" alt="Caramelized Onion Burger">
+                        <h4>Caramelized Onion Burger</h4>
+                        <p>₱200</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/clubhouse.jpg" alt="Clubhouse">
+                        <h4>Clubhouse</h4>
+                        <p>₱250</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/ham%20and%20egg.jpg" alt="Ham and Egg">
+                        <h4>Ham and Egg</h4>
+                        <p>₱200</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PASTRIES SECTION -->
+            <div class="product-category" id="pastries">
+                <div class="category-header">
+                    <div>
+                        <h3>PASTRIES</h3>
+                        <p class="category-description">Freshly baked treats to pair with your favorite drink.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/muffin.jpg" alt="Muffin">
+                        <h4>Muffin</h4>
+                        <p>₱75</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/cinammon%20roll.jpg" alt="Cinnamon Roll">
+                        <h4>Cinnamon Roll</h4>
+                        <p>₱105</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/chocolate%20crinkle.jpg" alt="Chocolate Crinkle">
+                        <h4>Chocolate Crinkle</h4>
+                        <p>₱20</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CAKES SECTION -->
+            <div class="product-category" id="cakes">
+                <div class="category-header">
+                    <div>
+                        <h3>CAKES</h3>
+                        <p class="category-description">Celebration-ready favorites for every sweet occasion.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/ube%20de%20leche.jpg" alt="Ube de Leche">
+                        <h4>Ube de Leche</h4>
+                        <p>₱1300</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/yema%20cake.jpg" alt="Yema Cake">
+                        <h4>Yema Cake</h4>
+                        <p>₱800</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/carrot%20cake.jpg" alt="Carrot Cake">
+                        <h4>Carrot Cake</h4>
+                        <p>₱1350</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RICE MEALS SECTION -->
+            <div class="product-category" id="rice-meals">
+                <div class="category-header">
+                    <div>
+                        <h3>RICE MEALS</h3>
+                        <p class="category-description">Familiar, filling plates for a proper café meal.</p>
+                    </div>
+                </div>
+
+                <div class="product-wheel">
+                    <div class="product-card">
+                        <img src="../assets/productsss/garlic%20pepper%20beef.jpg" alt="Garlic Pepper Beef">
+                        <h4>Garlic Pepper Beef</h4>
+                        <p>₱180</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/chicken%20ala%20king.jpg" alt="Chicken Ala King">
+                        <h4>Chicken Ala King</h4>
+                        <p>₱180</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="../assets/productsss/chicken%20katsu.jpg" alt="Chicken Katsu">
+                        <h4>Chicken Katsu</h4>
+                        <p>₱170</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-now-anchor">
+                <button class="order-now-cta" type="button">order now!</button>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="../js/sidebar-modals.js" defer></script>
+    <script src="../js/nav.js" defer></script>
+    <script src="../js/products.js" defer></script>
+    <script src="../js/products-cart.js" defer></script>
+
+</body>
+</html>
