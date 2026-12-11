@@ -148,31 +148,31 @@ body {
 }
 
 /* Alternating category backgrounds */
-.product-category:nth-child(1) {
+#coffee {
     background: var(--strawberry);
 }
 
-.product-category:nth-child(2) {
+#non-coffee {
     background: var(--blush);
 }
 
-.product-category:nth-child(3) {
+#pasta {
     background: var(--butter);
 }
 
-.product-category:nth-child(4) {
+#sandwiches {
     background: var(--peach);
 }
 
-.product-category:nth-child(5) {
+#pastries {
     background: var(--pink);
 }
 
-.product-category:nth-child(6) {
+#cakes {
     background: var(--blush);
 }
 
-.product-category:nth-child(7) {
+#rice-meals {
     background: var(--peach);
 }
 
@@ -207,7 +207,7 @@ body {
     letter-spacing: 0.18em;
 }
 
-.product-category:nth-child(1) .category-header > div::before {
+#coffee .category-header > div::before {
     color: var(--pink);
 }
 
@@ -220,7 +220,7 @@ body {
     line-height: 1.25;
 }
 
-.product-category:nth-child(1) h3 {
+#coffee h3 {
     color: var(--off-white);
 }
 
@@ -234,7 +234,7 @@ body {
     content: "";
 }
 
-.product-category:nth-child(1) h3::after {
+#coffee h3::after {
     background: var(--pink);
 }
 
@@ -246,7 +246,7 @@ body {
     line-height: 1.6;
 }
 
-.product-category:nth-child(1) .category-description {
+#coffee .category-description {
     color: rgba(255, 249, 246, 0.85);
 }
 
