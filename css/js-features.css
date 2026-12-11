@@ -1,0 +1,567 @@
+/* =========================================================
+   js-features.css
+   Styles for everything the JavaScript builds: product search
+   toolbar, details popup, cart bridge, gallery share dialog,
+   contact form messages. Uses the Strawberry Cream palette.
+   Link it AFTER the page's own css files.
+   ========================================================= */
+
+:root {
+	--js-strawberry: #B83250;
+	--js-rose: #E77B91;
+	--js-pink: #F5B8CC;
+	--js-blush: #FCE9EF;
+	--js-peach: #FFF0E9;
+	--js-berry: #542A3A;
+	--js-offwhite: #FFF9F6;
+	--js-muted: #806773;
+}
+
+/* Used by JS to hide cards/sections that do not match the filter. */
+.is-hidden {
+	display: none !important;
+}
+
+/* =========================================================
+   PRODUCTS: search + filter toolbar
+   ========================================================= */
+.product-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 14px;
+	width: min(100%, 1440px);
+	box-sizing: border-box;
+	margin: 0 auto 1.5rem;
+	padding: 14px 18px;
+	border: 1px solid rgba(184, 50, 80, 0.15);
+	border-radius: 18px;
+	background: var(--js-blush);
+}
+
+.product-toolbar .toolbar-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	min-width: 170px;
+}
+
+.product-toolbar .toolbar-search {
+	flex: 1 1 260px;
+}
+
+.product-toolbar label {
+	color: var(--js-berry);
+	font: 700 0.72rem Arial, sans-serif;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.product-toolbar input,
+.product-toolbar select {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 11px 14px;
+	border: 1px solid rgba(84, 42, 58, 0.25);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--js-berry);
+	font: 0.9rem Arial, sans-serif;
+}
+
+.product-toolbar input:focus-visible,
+.product-toolbar select:focus-visible,
+.toolbar-clear:focus-visible,
+.product-empty-button:focus-visible {
+	outline: 3px solid var(--js-pink);
+	outline-offset: 1px;
+}
+
+.toolbar-clear {
+	padding: 11px 18px;
+	border: 1px solid var(--js-strawberry);
+	border-radius: 999px;
+	background: transparent;
+	color: var(--js-strawberry);
+	cursor: pointer;
+	font: 700 0.78rem Arial, sans-serif;
+}
+
+.toolbar-clear:hover {
+	background: var(--js-strawberry);
+	color: #fff;
+}
+
+.toolbar-count {
+	order: 5;
+	flex: 1 1 180px;
+	margin: 0;
+	color: var(--js-muted);
+	font: 0.8rem Arial, sans-serif;
+}
+
+/* cart button inside the toolbar */
+.product-toolbar .cart-open-button {
+	order: 6;
+	position: static;
+	margin: 0 0 0 auto;
+	flex: 0 0 auto;
+}
+
+.product-empty {
+	margin: 0 0 2rem;
+	padding: 2rem 1rem;
+	border: 2px dashed var(--js-pink);
+	border-radius: 18px;
+	text-align: center;
+	color: var(--js-berry);
+	font-family: Arial, sans-serif;
+}
+
+/* =========================================================
+   PRODUCTS: cards with the extra buttons
+   ========================================================= */
+.menu-content .product-card {
+	height: auto;
+	min-height: 0;
+	padding-bottom: 0.9rem;
+}
+
+.product-card.is-clickable {
+	cursor: pointer;
+}
+
+.product-card.is-clickable:focus-visible {
+	outline: 3px solid var(--js-strawberry);
+	outline-offset: 3px;
+}
+
+.product-card .product-favorite-toggle {
+	margin: 0.2rem 1rem 0 1rem;
+	align-self: flex-start;
+}
+
+/* The cart css was written for another palette: give it the Strawberry Cream colours */
+.cart-layer,
+.cart-open-button,
+.product-card .add-to-cart-button {
+	--rose: #B83250;
+	--dark-gray: #542A3A;
+	--cream: #FFF0E9;
+	--pink: #F5B8CC;
+}
+
+.menu-content .product-card .add-to-cart-button {
+	display: block;
+	width: calc(100% - 2rem);
+	margin: 0.7rem 1rem 0;
+	padding: 0.65rem 0.8rem;
+	font-size: 0.72rem;
+	box-shadow: none;
+}
+
+.cart-drawer {
+	background: var(--js-offwhite);
+}
+
+/* The cart css sets display on these elements, which beats the hidden attribute.
+   This makes hidden mean hidden again. */
+.cart-drawer [hidden] {
+	display: none !important;
+}
+
+.cart-item-placeholder {
+	font: 700 1.4rem Georgia, serif;
+}
+
+.cart-drawer .field-error,
+.checkout-form .field-error {
+	display: block;
+	min-height: 0;
+	margin-top: 5px;
+	color: var(--js-strawberry);
+	font: 0.74rem Arial, sans-serif;
+}
+
+.checkout-form [aria-invalid="true"] {
+	border-color: var(--js-strawberry);
+}
+
+.order-success .success-warning {
+	margin: 14px 0;
+	padding: 12px;
+	border-radius: 10px;
+	background: var(--js-peach);
+	color: var(--js-berry);
+	font: 0.78rem/1.5 Arial, sans-serif;
+}
+
+/* =========================================================
+   PRODUCTS: details popup
+   ========================================================= */
+.product-dialog {
+	width: min(560px, calc(100% - 32px));
+	max-height: calc(100vh - 32px);
+	padding: 0;
+	overflow: auto;
+	border: 1px solid var(--js-pink);
+	border-radius: 20px;
+	background: var(--js-offwhite);
+	color: var(--js-berry);
+	box-shadow: 0 24px 60px rgba(84, 42, 58, 0.3);
+}
+
+.product-dialog::backdrop {
+	background: rgba(84, 42, 58, 0.65);
+}
+
+.product-dialog-close {
+	position: absolute;
+	top: 10px;
+	right: 12px;
+	z-index: 2;
+	width: 38px;
+	height: 38px;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(255, 249, 246, 0.92);
+	color: var(--js-strawberry);
+	cursor: pointer;
+	font-size: 1.6rem;
+	line-height: 1;
+}
+
+.product-dialog-media img {
+	display: block;
+	width: 100%;
+	max-height: 340px;
+	object-fit: cover;
+}
+
+.product-dialog-placeholder {
+	display: grid;
+	height: 180px;
+	place-items: center;
+	background: var(--js-blush);
+	color: var(--js-strawberry);
+	font: 700 2rem Georgia, serif;
+}
+
+.product-dialog-body {
+	padding: 22px 26px 26px;
+}
+
+.product-dialog-category {
+	margin: 0 0 6px;
+	color: var(--js-strawberry);
+	font: 700 0.72rem Arial, sans-serif;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
+.product-dialog-title {
+	margin: 0 0 8px;
+	font: 700 1.7rem Georgia, serif;
+}
+
+.product-dialog-price {
+	margin: 0 0 12px;
+	color: var(--js-strawberry);
+	font: 800 1.3rem Arial, sans-serif;
+}
+
+.product-dialog-note {
+	margin: 0 0 18px;
+	color: var(--js-muted);
+	font: 0.9rem/1.6 Arial, sans-serif;
+}
+
+.product-dialog-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.product-dialog-actions button {
+	padding: 11px 20px;
+	border: 1px solid var(--js-strawberry);
+	border-radius: 999px;
+	cursor: pointer;
+	font: 700 0.78rem Arial, sans-serif;
+}
+
+.product-dialog-actions .dialog-add {
+	background: var(--js-strawberry);
+	color: #fff;
+}
+
+.product-dialog-actions .dialog-fav {
+	background: transparent;
+	color: var(--js-strawberry);
+}
+
+.product-dialog-actions button:hover {
+	background: var(--js-berry);
+	border-color: var(--js-berry);
+	color: #fff;
+}
+
+.product-dialog-feedback {
+	min-height: 1.2em;
+	margin: 12px 0 0;
+	color: var(--js-berry);
+	font: 0.82rem Arial, sans-serif;
+}
+
+/* =========================================================
+   GALLERY: share dialog + lightbox tweaks
+   ========================================================= */
+.share-status {
+	max-width: 520px;
+	margin: 16px auto 0;
+	font: 0.85rem/1.5 Arial, sans-serif;
+}
+
+.share-dialog {
+	width: min(480px, calc(100% - 32px));
+	max-height: calc(100vh - 32px);
+	padding: 26px;
+	overflow: auto;
+	border: 1px solid var(--js-pink);
+	border-radius: 20px;
+	background: var(--js-offwhite);
+	color: var(--js-berry);
+	box-shadow: 0 24px 60px rgba(84, 42, 58, 0.3);
+}
+
+.share-dialog::backdrop {
+	background: rgba(84, 42, 58, 0.65);
+}
+
+.share-close {
+	position: absolute;
+	top: 10px;
+	right: 12px;
+	border: 0;
+	background: transparent;
+	color: var(--js-strawberry);
+	cursor: pointer;
+	font-size: 1.8rem;
+	line-height: 1;
+}
+
+.share-title {
+	margin: 0 0 6px;
+	font: 700 1.5rem Georgia, serif;
+}
+
+.share-intro {
+	margin: 0 0 16px;
+	color: var(--js-muted);
+	font: 0.88rem/1.5 Arial, sans-serif;
+}
+
+.share-form label {
+	display: block;
+	margin: 12px 0;
+	font: 700 0.78rem Arial, sans-serif;
+}
+
+.share-form label input[type="text"] {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	margin-top: 6px;
+	padding: 11px 12px;
+	border: 1px solid rgba(84, 42, 58, 0.3);
+	border-radius: 10px;
+	background: #fff;
+	color: var(--js-berry);
+	font: 0.9rem Arial, sans-serif;
+}
+
+.share-form input:focus-visible {
+	outline: 3px solid var(--js-pink);
+}
+
+.share-form .share-drop {
+	display: grid;
+	gap: 6px;
+	place-items: center;
+	margin: 0 0 14px;
+	padding: 28px 16px;
+	border: 2px dashed var(--js-rose);
+	border-radius: 14px;
+	background: var(--js-blush);
+	cursor: pointer;
+	text-align: center;
+}
+
+.share-form .share-drop[hidden] {
+	display: none;
+}
+
+.share-drop:hover,
+.share-drop:focus-within {
+	border-color: var(--js-strawberry);
+}
+
+.share-drop-text {
+	color: var(--js-strawberry);
+	font-size: 1rem;
+}
+
+.share-drop-hint {
+	color: var(--js-muted);
+	font-weight: 400;
+}
+
+/* visually hidden but still keyboard-focusable */
+.share-file {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.share-preview {
+	margin: 0 0 14px;
+	text-align: center;
+}
+
+.share-preview img {
+	display: block;
+	width: 100%;
+	max-height: 260px;
+	border-radius: 14px;
+	object-fit: cover;
+}
+
+.share-preview-name {
+	margin: 8px 0;
+	color: var(--js-muted);
+	font: 0.8rem Arial, sans-serif;
+	overflow-wrap: anywhere;
+}
+
+.share-remove {
+	padding: 8px 16px;
+	border: 1px solid var(--js-strawberry);
+	border-radius: 999px;
+	background: transparent;
+	color: var(--js-strawberry);
+	cursor: pointer;
+	font: 700 0.75rem Arial, sans-serif;
+}
+
+.share-remove:hover {
+	background: var(--js-strawberry);
+	color: #fff;
+}
+
+.share-error {
+	min-height: 1.1em;
+	margin: 6px 0;
+	color: var(--js-strawberry);
+	font: 700 0.8rem Arial, sans-serif;
+}
+
+.share-note {
+	margin: 6px 0 14px;
+	color: var(--js-muted);
+	font: 0.76rem/1.5 Arial, sans-serif;
+}
+
+.share-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+}
+
+.share-actions button {
+	padding: 11px 22px;
+	border: 1px solid var(--js-strawberry);
+	border-radius: 999px;
+	cursor: pointer;
+	font: 700 0.78rem Arial, sans-serif;
+}
+
+.share-cancel {
+	background: transparent;
+	color: var(--js-strawberry);
+}
+
+.share-post {
+	background: var(--js-strawberry);
+	color: #fff;
+}
+
+.share-actions button:hover {
+	background: var(--js-berry);
+	border-color: var(--js-berry);
+	color: #fff;
+}
+
+/* =========================================================
+   CONTACT: validation messages
+   ========================================================= */
+.contact-form-card .field-error {
+	display: block;
+	min-height: 0;
+	margin-top: 4px;
+	color: var(--js-strawberry);
+	font: 700 0.78rem Arial, sans-serif;
+}
+
+.contact-form-card [aria-invalid="true"] {
+	border-color: var(--js-strawberry);
+	outline-color: var(--js-strawberry);
+}
+
+.contact-form-card .field-counter {
+	display: block;
+	margin-top: 2px;
+	color: var(--js-muted);
+	font: 0.74rem Arial, sans-serif;
+	text-align: right;
+}
+
+.contact-form-card .form-demo-note {
+	margin: 16px 0 0;
+	padding: 10px 14px;
+	border-radius: 10px;
+	background: var(--js-peach);
+	color: var(--js-berry);
+	font: 0.8rem/1.5 Arial, sans-serif;
+}
+
+.contact-form-card .form-status {
+	margin: 14px 0 0;
+	font: 0.9rem/1.6 Arial, sans-serif;
+}
+
+.contact-form-card .form-status.error {
+	color: var(--js-strawberry);
+	font-weight: 700;
+}
+
+.contact-form-card .form-status.success {
+	padding: 12px 14px;
+	border-radius: 10px;
+	background: var(--js-blush);
+	color: var(--js-berry);
+}
+
+.contact-form-card .form-status:empty {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.product-card,
+	.product-dialog,
+	.share-dialog {
+		transition: none;
+	}
+}
