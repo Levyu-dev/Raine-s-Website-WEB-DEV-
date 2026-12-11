@@ -134,6 +134,7 @@ body {
     box-sizing: border-box;
     flex-direction: column;
     padding: 16px 14px;
+    overflow-x: hidden;
     overflow-y: auto;
     scrollbar-color: rgba(184, 50, 80, 0.45) transparent;
     scrollbar-width: thin;
@@ -356,31 +357,6 @@ body {
     display: none;
 }
 
-.sidebar a[data-tooltip]::after,
-.sidebar button[data-tooltip]::after {
-    position: absolute;
-    z-index: 60;
-    left: calc(100% + 10px);
-    top: 50%;
-    border-radius: 6px;
-    padding: 7px 10px;
-    background: var(--nav-dark-gray);
-    color: var(--nav-white);
-    content: attr(data-tooltip);
-    font-size: 12px;
-    font-weight: 400;
-    opacity: 0;
-    pointer-events: none;
-    transform: translate(-4px, -50%);
-    transition: opacity 160ms ease, transform 160ms ease;
-    white-space: nowrap;
-}
-
-.sidebar a[data-tooltip],
-.sidebar button[data-tooltip] {
-    position: relative;
-}
-
 /* Collapsed sidebar */
 
 body.sidebar-collapsed {
@@ -459,12 +435,6 @@ body .gallery {
 
 .menu-content {
     margin-right: 32px;
-}
-
-.sidebar-collapse-toggle,
-.sidebar a,
-.sidebar button {
-    transition: background-color 180ms ease, color 180ms ease, opacity 180ms ease;
 }
 
 .home-main,

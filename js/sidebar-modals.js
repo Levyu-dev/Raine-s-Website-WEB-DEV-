@@ -22,7 +22,6 @@
         profile: "My Profile",
         favorites: "My Favorite Products",
         orders: "My Orders",
-        branches: "Our Branches",
         settings: "Settings",
         help: "Help & Support",
         logout: "Log Out"
@@ -31,7 +30,6 @@
         "my profile": "profile",
         favorites: "favorites",
         "my orders": "orders",
-        "our branches": "branches",
         settings: "settings",
         "help & support": "help",
         "log out": "logout"
@@ -489,24 +487,6 @@
         }));
     }
 
-    function renderBranches() {
-        content.replaceChildren();
-        const locations = [
-            ["Molo", "Infante St., Molo, Iloilo City"],
-            ["Jaro", "Gate 4 CPU Lopez Jaena St., Brgy. San Isidro, Jaro, Iloilo City"]
-        ];
-        const list = node("div", "branch-list");
-        locations.forEach(([name, address]) => {
-            const item = node("article", "branch-item");
-            item.append(node("h3", "", name), node("p", "", address));
-            list.append(item);
-        });
-        content.append(list);
-        const contactLink = node("a", "account-button account-button-primary", "Contact Us");
-        contactLink.href = "Contact.html";
-        content.append(contactLink);
-    }
-
     function applySettings(settings) {
         document.body.classList.toggle("account-large-text", Boolean(settings.largerText));
         document.body.classList.toggle("account-reduced-motion", Boolean(settings.reduceMotion));
@@ -592,7 +572,7 @@
         faq.append(node("h3", "", "Frequently Asked Questions"));
         const questions = [
             ["How can I ask about an order?", "The checkout on this website is a demonstration and does not send orders to the bakery. To order, call +63 960 863 6821 or message Raine's on Facebook."],
-            ["Where can I find Raine's branches?", "Raine's locations are listed in the Our Branches window in the sidebar."],
+            ["Where can I find Raine's branches?", "Visit the Contact Us page for branch locations and contact details."],
             ["How can I share feedback or ask a question?", "Use the inquiry form on the Contact Us page and select your preferred branch."]
         ];
         questions.forEach(([question, answer]) => {
@@ -603,7 +583,7 @@
         const contact = node("section", "support-section");
         contact.append(node("h3", "", "Business contact"));
         contact.append(node("p", "", "Phone: +63 960 863 6821"));
-        contact.append(node("p", "", "For branch addresses, see Our Branches."));
+        contact.append(node("p", "", "For branch addresses, visit the Contact Us page."));
         const contactLink = node("a", "account-button account-button-primary", "Contact Support");
         contactLink.href = "Contact.html#contact-form";
         contact.append(contactLink);
@@ -632,8 +612,6 @@
             renderFavorites();
         } else if (view === "orders") {
             renderOrders();
-        } else if (view === "branches") {
-            renderBranches();
         } else if (view === "settings") {
             renderSettings();
         } else if (view === "help") {

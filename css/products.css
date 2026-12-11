@@ -483,11 +483,6 @@ body {
         padding-right: 0.5rem;
     }
 
-    .product-card {
-        width: 250px;
-        height: 320px;
-        flex-basis: 250px;
-    }
 }
 
 /* Mobile */

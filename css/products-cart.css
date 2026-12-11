@@ -437,10 +437,6 @@ body.cart-is-open {
 }
 
 /* Cart button positioning */
-.menu-header {
-    position: relative;
-}
-
 .cart-open-button {
     position: absolute;
     top: 12.5rem;
@@ -464,10 +460,6 @@ body.cart-is-open {
     .cart-drawer {
         width: 100%;
         padding: 22px 18px;
-    }
-
-    .product-card {
-        height: 355px;
     }
 }
 

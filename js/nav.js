@@ -55,6 +55,10 @@
         return;
     }
 
+    sidebar.querySelectorAll("[data-tooltip]").forEach(item => {
+        item.title = item.dataset.tooltip;
+    });
+
     const mobileViewport = window.matchMedia("(max-width: 900px)");
 
     function setDrawerOpen(open, restoreFocus) {
